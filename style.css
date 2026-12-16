@@ -1,16 +1,17 @@
 
-/* JWLLP 37 – Slate Blue & Deep Teal Theme */
+/* JWLLP 37 – Dusty Blue & Deep Teal Theme */
 
 /* Color palette */
 
 :root {
-  --slate-blue: #465A69;
+  --dusty-blue: #8FA5B5;
+  --deep-dusty-blue: #526B7D;
+  --dark-blue: #263D4D;
   --deep-teal: #315B60;
-  --dark-slate: #344652;
   --muted-teal: #78999A;
   --soft-aqua: #B4D4D1;
   --pale-teal: #E5EEEE;
-  --mist-blue: #E8EEF2;
+  --pale-blue: #E8EFF3;
   --pale-ivory: #F8F9F7;
   --charcoal: #333333;
   --border-color: #D2DDDF;
@@ -36,7 +37,7 @@ a {
 }
 
 a:hover {
-  color: var(--dark-slate);
+  color: var(--dark-blue);
 }
 
 /* Layout */
@@ -50,23 +51,23 @@ a:hover {
 /* Header & Nav */
 
 .site-header {
-  background: var(--slate-blue);
-  color: #ffffff;
+  background: var(--dusty-blue);
+  color: var(--dark-blue);
   padding: 1.2rem 0;
   margin-bottom: 1.5rem;
-  box-shadow: 0 2px 8px rgba(52, 70, 82, 0.15);
+  box-shadow: 0 2px 8px rgba(38, 61, 77, 0.15);
 }
 
 .site-title {
   margin: 0;
-  color: #ffffff;
+  color: var(--dark-blue);
   font-size: 1.4rem;
   font-weight: 600;
 }
 
 .site-subtitle {
   margin: 0.2rem 0 0;
-  color: var(--mist-blue);
+  color: var(--dark-blue);
   font-size: 0.95rem;
   opacity: 1;
 }
@@ -94,7 +95,7 @@ a:hover {
 
 .navbar a:hover,
 .navbar a.active {
-  background: var(--pale-teal);
+  background: var(--pale-blue);
   color: var(--deep-teal);
   border-color: var(--border-color);
 }
@@ -105,14 +106,14 @@ main {
   background: #ffffff;
   border-radius: 12px;
   padding: 1.5rem;
-  box-shadow: 0 2px 8px rgba(52, 70, 82, 0.08);
+  box-shadow: 0 2px 8px rgba(38, 61, 77, 0.08);
   margin-bottom: 1.5rem;
 }
 
 h1,
 h2,
 h3 {
-  color: var(--slate-blue);
+  color: var(--deep-dusty-blue);
   margin-top: 0;
 }
 
@@ -136,7 +137,7 @@ h3 {
 }
 
 .highlight-box {
-  background: var(--pale-teal);
+  background: var(--pale-blue);
   border-radius: 10px;
   padding: 1rem 1.2rem;
   border-left: 4px solid var(--deep-teal);
@@ -187,8 +188,8 @@ ul li::marker {
 }
 
 .table-like th {
-  background: var(--mist-blue);
-  color: var(--slate-blue);
+  background: var(--pale-blue);
+  color: var(--deep-dusty-blue);
 }
 
 .badge {
@@ -204,7 +205,7 @@ ul li::marker {
 
 .site-footer {
   font-size: 0.8rem;
-  color: var(--mist-blue);
+  color: #ffffff;
   background: var(--deep-teal);
   text-align: center;
   padding: 1rem;
@@ -222,7 +223,7 @@ ul li::marker {
   max-width: 700px;
   width: 100%;
   border-radius: 8px;
-  box-shadow: 0 6px 18px rgba(52, 70, 82, 0.15);
+  box-shadow: 0 6px 18px rgba(38, 61, 77, 0.15);
   transition: transform 0.2s ease;
 }
 
