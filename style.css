@@ -1,3 +1,18 @@
+
+/* JWLLP 37 – Burgundy & Warm Ivory Theme */
+
+/* Color palette */
+
+:root {
+  --burgundy: #722F37;
+  --dark-burgundy: #501F26;
+  --muted-burgundy: #96535C;
+  --soft-rose: #F5EAEC;
+  --warm-ivory: #FAF8F5;
+  --charcoal: #333333;
+  --border-color: #D9C4C8;
+}
+
 /* Global styles */
 
 * {
@@ -9,8 +24,16 @@ body {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     sans-serif;
   line-height: 1.6;
-  color: #222;
-  background-color: #f7f7fb;
+  color: var(--charcoal);
+  background-color: var(--warm-ivory);
+}
+
+a {
+  color: var(--burgundy);
+}
+
+a:hover {
+  color: var(--dark-burgundy);
 }
 
 /* Layout */
@@ -24,49 +47,53 @@ body {
 /* Header & Nav */
 
 .site-header {
-  background: #182444;
-  color: #fff;
+  background: var(--burgundy);
+  color: #ffffff;
   padding: 1.2rem 0;
   margin-bottom: 1.5rem;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 2px 8px rgba(80, 31, 38, 0.15);
 }
-
 
 .site-title {
   margin: 0;
-  color: #ffffff; 
+  color: #ffffff;
   font-size: 1.4rem;
   font-weight: 600;
 }
 
 .site-subtitle {
   margin: 0.2rem 0 0;
-   color: #e8e8e8;  
+  color: #E8D6D9;
   font-size: 0.95rem;
-  opacity: 0.85;
+  opacity: 1;
 }
 
 .navbar {
-  margin-top: 1rem;
+  margin-top: 1.5rem;
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 0.5rem;
+  background: var(--dark-burgundy);
+  padding: 0.6rem;
+  border-radius: 8px;
 }
 
 .navbar a {
   text-decoration: none;
-  color: #e4e8ff;
+  color: #F5EAEC;
   font-size: 0.9rem;
   padding: 0.4rem 0.7rem;
   border-radius: 999px;
   border: 1px solid transparent;
+  transition: all 0.2s ease;
 }
 
 .navbar a:hover,
 .navbar a.active {
-  background: #f7f7fb;
-  color: #182444;
-  border-color: #d5daf5;
+  background: var(--warm-ivory);
+  color: var(--burgundy);
+  border-color: var(--border-color);
 }
 
 /* Main content */
@@ -75,14 +102,14 @@ main {
   background: #ffffff;
   border-radius: 12px;
   padding: 1.5rem;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 8px rgba(80, 31, 38, 0.08);
   margin-bottom: 1.5rem;
 }
 
 h1,
 h2,
 h3 {
-  color: #182444;
+  color: var(--burgundy);
   margin-top: 0;
 }
 
@@ -102,21 +129,29 @@ h3 {
 
 .lead {
   font-size: 1.02rem;
-  color: #333;
+  color: var(--charcoal);
 }
 
 .highlight-box {
-  background: #f1f3ff;
+  background: var(--soft-rose);
   border-radius: 10px;
   padding: 1rem 1.2rem;
-  border-left: 4px solid #4a59c2;
+  border-left: 4px solid var(--burgundy);
   margin: 1rem 0 1.5rem;
+}
+
+.highlight-box strong {
+  color: var(--burgundy);
 }
 
 /* Lists, tables */
 
 ul {
   padding-left: 1.2rem;
+}
+
+ul li::marker {
+  color: var(--muted-burgundy);
 }
 
 .key-dates {
@@ -132,6 +167,7 @@ ul {
   display: inline-block;
   min-width: 220px;
   font-weight: 600;
+  color: var(--burgundy);
 }
 
 .table-like {
@@ -143,8 +179,13 @@ ul {
 .table-like th,
 .table-like td {
   padding: 0.5rem 0.3rem;
-  border-bottom: 1px solid #e2e2ec;
+  border-bottom: 1px solid var(--border-color);
   text-align: left;
+}
+
+.table-like th {
+  background: var(--soft-rose);
+  color: var(--burgundy);
 }
 
 .badge {
@@ -152,17 +193,44 @@ ul {
   padding: 0.1rem 0.6rem;
   border-radius: 999px;
   font-size: 0.8rem;
-  background: #e8ecff;
-  color: #182444;
+  background: var(--soft-rose);
+  color: var(--burgundy);
 }
 
 /* Footer */
 
 .site-footer {
   font-size: 0.8rem;
-  color: #666;
+  color: #E8D6D9;
+  background: var(--dark-burgundy);
   text-align: center;
-  padding-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+/* Poster */
+
+.poster-box {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.poster-image {
+  max-width: 700px;
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(80, 31, 38, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.poster-image:hover {
+  transform: scale(1.02);
+}
+
+.poster-caption {
+  font-size: 0.9rem;
+  color: #666666;
+  margin-top: 0.6rem;
 }
 
 /* Responsive */
@@ -180,27 +248,18 @@ ul {
     min-width: 0;
     display: block;
   }
-}
 
-.poster-box {
-  text-align: center;
-  margin: 2rem 0;
-}
+  .navbar {
+    justify-content: center;
+    gap: 0.3rem;
+  }
 
-.poster-image {
-  max-width: 700px;
-  width: 150%;
-  border-radius: 8px;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
-  transition: transform 0.2s ease;
-}
+  .navbar a {
+    font-size: 0.85rem;
+    padding: 0.35rem 0.6rem;
+  }
 
-.poster-image:hover {
-  transform: scale(1.5);
-}
-
-.poster-caption {
-  font-size: 0.9rem;
-  color: #555;
-  margin-top: 0.6rem;
+  .poster-image:hover {
+    transform: none;
+  }
 }
