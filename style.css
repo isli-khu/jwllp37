@@ -1,16 +1,19 @@
 
-/* JWLLP 37 – Burgundy & Warm Ivory Theme */
+/* JWLLP 37 – Slate Blue & Deep Teal Theme */
 
 /* Color palette */
 
 :root {
-  --burgundy: #722F37;
-  --dark-burgundy: #501F26;
-  --muted-burgundy: #96535C;
-  --soft-rose: #F5EAEC;
-  --warm-ivory: #FAF8F5;
+  --slate-blue: #465A69;
+  --deep-teal: #315B60;
+  --dark-slate: #344652;
+  --muted-teal: #78999A;
+  --soft-aqua: #B4D4D1;
+  --pale-teal: #E5EEEE;
+  --mist-blue: #E8EEF2;
+  --pale-ivory: #F8F9F7;
   --charcoal: #333333;
-  --border-color: #D9C4C8;
+  --border-color: #D2DDDF;
 }
 
 /* Global styles */
@@ -25,15 +28,15 @@ body {
     sans-serif;
   line-height: 1.6;
   color: var(--charcoal);
-  background-color: var(--warm-ivory);
+  background-color: var(--pale-ivory);
 }
 
 a {
-  color: var(--burgundy);
+  color: var(--deep-teal);
 }
 
 a:hover {
-  color: var(--dark-burgundy);
+  color: var(--dark-slate);
 }
 
 /* Layout */
@@ -47,11 +50,11 @@ a:hover {
 /* Header & Nav */
 
 .site-header {
-  background: var(--burgundy);
+  background: var(--slate-blue);
   color: #ffffff;
   padding: 1.2rem 0;
   margin-bottom: 1.5rem;
-  box-shadow: 0 2px 8px rgba(80, 31, 38, 0.15);
+  box-shadow: 0 2px 8px rgba(52, 70, 82, 0.15);
 }
 
 .site-title {
@@ -63,7 +66,7 @@ a:hover {
 
 .site-subtitle {
   margin: 0.2rem 0 0;
-  color: #E8D6D9;
+  color: var(--mist-blue);
   font-size: 0.95rem;
   opacity: 1;
 }
@@ -74,14 +77,14 @@ a:hover {
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.5rem;
-  background: var(--dark-burgundy);
+  background: var(--deep-teal);
   padding: 0.6rem;
   border-radius: 8px;
 }
 
 .navbar a {
   text-decoration: none;
-  color: #F5EAEC;
+  color: #ffffff;
   font-size: 0.9rem;
   padding: 0.4rem 0.7rem;
   border-radius: 999px;
@@ -91,8 +94,8 @@ a:hover {
 
 .navbar a:hover,
 .navbar a.active {
-  background: var(--warm-ivory);
-  color: var(--burgundy);
+  background: var(--pale-teal);
+  color: var(--deep-teal);
   border-color: var(--border-color);
 }
 
@@ -102,14 +105,14 @@ main {
   background: #ffffff;
   border-radius: 12px;
   padding: 1.5rem;
-  box-shadow: 0 2px 8px rgba(80, 31, 38, 0.08);
+  box-shadow: 0 2px 8px rgba(52, 70, 82, 0.08);
   margin-bottom: 1.5rem;
 }
 
 h1,
 h2,
 h3 {
-  color: var(--burgundy);
+  color: var(--slate-blue);
   margin-top: 0;
 }
 
@@ -133,15 +136,15 @@ h3 {
 }
 
 .highlight-box {
-  background: var(--soft-rose);
+  background: var(--pale-teal);
   border-radius: 10px;
   padding: 1rem 1.2rem;
-  border-left: 4px solid var(--burgundy);
+  border-left: 4px solid var(--deep-teal);
   margin: 1rem 0 1.5rem;
 }
 
 .highlight-box strong {
-  color: var(--burgundy);
+  color: var(--deep-teal);
 }
 
 /* Lists, tables */
@@ -151,7 +154,7 @@ ul {
 }
 
 ul li::marker {
-  color: var(--muted-burgundy);
+  color: var(--deep-teal);
 }
 
 .key-dates {
@@ -167,7 +170,7 @@ ul li::marker {
   display: inline-block;
   min-width: 220px;
   font-weight: 600;
-  color: var(--burgundy);
+  color: var(--deep-teal);
 }
 
 .table-like {
@@ -184,8 +187,8 @@ ul li::marker {
 }
 
 .table-like th {
-  background: var(--soft-rose);
-  color: var(--burgundy);
+  background: var(--mist-blue);
+  color: var(--slate-blue);
 }
 
 .badge {
@@ -193,16 +196,16 @@ ul li::marker {
   padding: 0.1rem 0.6rem;
   border-radius: 999px;
   font-size: 0.8rem;
-  background: var(--soft-rose);
-  color: var(--burgundy);
+  background: var(--pale-teal);
+  color: var(--deep-teal);
 }
 
 /* Footer */
 
 .site-footer {
   font-size: 0.8rem;
-  color: #E8D6D9;
-  background: var(--dark-burgundy);
+  color: var(--mist-blue);
+  background: var(--deep-teal);
   text-align: center;
   padding: 1rem;
   border-radius: 8px;
@@ -219,7 +222,7 @@ ul li::marker {
   max-width: 700px;
   width: 100%;
   border-radius: 8px;
-  box-shadow: 0 6px 18px rgba(80, 31, 38, 0.15);
+  box-shadow: 0 6px 18px rgba(52, 70, 82, 0.15);
   transition: transform 0.2s ease;
 }
 
