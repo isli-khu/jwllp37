@@ -267,3 +267,23 @@ ul li::marker {
     transform: none;
   }
 }
+
+/* Confirmed Speakers and Talk Titles */
+
+.talk-box {
+  background-color: #F1F5F7;
+  border-left: 3px solid #7896AC;
+  padding: 1rem 1.2rem;
+  margin-bottom: 0.8rem;
+  border-radius: 4px;
+  line-height: 1.7;
+}
+
+.talk-box strong {
+  color: #354F60;
+}
+
+.talk-box .speaker {
+  color: #626E77;
+  font-size: 0.95rem;
+}
