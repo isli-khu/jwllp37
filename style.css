@@ -281,6 +281,8 @@ ul li::marker {
 
 .talk-box strong {
   color: #354F60;
+  font-weight: 500;
+  font-size: 1rem;
 }
 
 .talk-box .speaker {
